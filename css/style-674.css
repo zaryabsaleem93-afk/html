@@ -1,0 +1,9 @@
+#forminator-module-674 .forminator-field .forminator-radio .forminator-radio-image,
+		#forminator-module-674 .forminator-field .forminator-checkbox .forminator-checkbox-image {
+							width: 70px;
+							height: 70px;
+					}
+
+	.forminator-ui.forminator-custom-form-674 {display: grid !important;grid-template-columns: 3fr 1fr !important;grid-template-rows: 1fr !important;grid-column-gap: 10px !important;grid-row-gap: 0px !important;}.forminator-ui.forminator-custom-form-674 .forminator-textarea{min-height: 55px !important;max-height: 55px !important;}
+ 
+ @media (max-width: 550px) { .forminator-ui.forminator-custom-form-674 {display: grid !important;grid-template-columns: 1fr !important;grid-template-rows: 2fr !important;grid-column-gap: 0px !important;grid-row-gap: 0px !important;} }
